@@ -1,0 +1,158 @@
+<html>
+<head>
+<title>STRAY KIDS</title>
+<style>
+  body{font-family:Arial;background:#111;color:white;margin:0}
+  nav{background:#d50000;padding:12px;text-align:center}
+  nav button{background:#d50000;color:white;border:none;font-weight:bold;margin:4px;cursor:pointer;font-size:15px}
+  nav button:hover{color:yellow}
+  .pagina{margin:20px;display:none}
+  .activa{display:block}
+  .grid{display:flex;flex-wrap:wrap;gap:15px}
+  .card{background:#222;border:2px solid #d50000;border-radius:15px;padding:15px;width:280px}
+  .card img{width:100%;height:300px;object-fit:cover;border-radius:10px}
+  .album img{height:280px}
+  .gal img{height:200px}
+  .noticia{background:#222;border-left:5px solid #d50000;padding:15px;margin:10px 0;border-radius:10px}
+  button.boton{background:#d50000;color:white;padding:10px;border:none;border-radius:5px;cursor:pointer}
+  video{width:100%;border-radius:15px}
+  h1{color:#ff5252}
+</style>
+</head>
+<body>
+
+<nav>
+  <button onclick="ver('p1')">Integrantes</button>
+  <button onclick="ver('p2')">Discografía</button>
+  <button onclick="ver('p3')">Galería</button>
+  <button onclick="ver('p4')">ComeBack</button>
+  <button onclick="ver('p5')">Noticias</button>
+  <button onclick="ver('p6')">Quiz</button>
+</nav>
+
+<!-- 1. INTEGRANTES -->
+<div id="p1" class="pagina activa">
+  <h1>STRAY KIDS</h1>
+  <p><b>SKZ</b> es un grupo de 8 chicos de JYP. Debutó el <b>25 de marzo de 2018</b> con <b>I am NOT</b>. Su fandom es <b>STAY</b> "You Make Stray Kids STAY". <b>3RACHA</b> (Bang Chan, Changbin y Han) produce sus canciones.</p>
+  <img src="skz.jpeg" style="width:100%;border-radius:15px">
+  <h2>Conoce a los integrantes! :3</h2>
+  <div class="grid">
+    <div class="card"><img src="bangchan.jpg"><h2>1. BANG CHAN</h2><p>방찬<br>3 oct 1997 - Sydney<br>Líder, productor, vocalista<br>SKZOO: Wolf Chan</p></div>
+    <div class="card"><img src="minho.webp"><h2>2. LEE KNOW</h2><p>리노<br>25 oct 1998 - Gimpo<br>Bailarín principal, vocalista<br>SKZOO: Leebit</p></div>
+    <div class="card"><img src="changbin.webp"><h2>3. CHANGBIN</h2><p>창빈<br>11 ago 1999 - Yongin<br>Rapero principal, productor<br>SKZOO: Dwaekki</p></div>
+    <div class="card"><img src="hyunjin.webp"><h2>4. HYUNJIN</h2><p>현진<br>20 mar 2000 - Seúl<br>Bailarín, visual<br>SKZOO: Jiniret</p></div>
+    <div class="card"><img src="han.jpeg"><h2>5. HAN</h2><p>한<br>14 sep 2000 - Incheon<br>Rapero, vocalista, productor<br>SKZOO: Quokka</p></div>
+    <div class="card"><img src="felix.jpeg"><h2>6. FELIX</h2><p>필릭스<br>15 sep 2000 - Sydney<br>Bailarín, rapero<br>SKZOO: BbokAri</p></div>
+    <div class="card"><img src="seungmin.webp"><h2>7. SEUNGMIN</h2><p>승민<br>22 sep 2000 - Seúl<br>Vocalista principal<br>SKZOO: PuppyM</p></div>
+    <div class="card"><img src="jeongin.webp"><h2>8. I.N</h2><p>아이엔<br>8 feb 2001 - Busan<br>Vocalista, maknae<br>SKZOO: FoxI.Ny</p></div>
+  </div>
+</div>
+
+<div id="p2" class="pagina">
+  <h1>Discografía</h1>
+  <div class="grid">
+    <div class="card album"><img src="imnot.jpeg"><h2>I am NOT (2018)</h2><p>District 9</p></div>
+    <div class="card album"><img src="golive.jpeg"><h2>GO LIVE (2020)</h2><p>God's Menu</p></div>
+    <div class="card album"><img src="noeasy.jpeg"><h2>NOEASY (2021)</h2><p>Thunderous</p></div>
+    <div class="card album"><img src="oddinary.jpeg"><h2>ODDINARY (2022)</h2><p>Maniac</p></div>
+    <div class="card album"><img src="maxident.jpeg"><h2>MAXIDENT (2022)</h2><p>Case 143</p></div>
+    <div class="card album"><img src="fivestar.jpg"><h2>5-STAR (2023)</h2><p>S-Class</p></div>
+    <div class="card album"><img src="rockstar.jpeg"><h2>ROCK-STAR (2023)</h2><p>LALALALA</p></div>
+    <div class="card album"><img src="ate.jpeg"><h2>ATE (2024)</h2><p>Chk Chk Boom</p></div>
+    <div class="card album"><img src="thisandthat.jpeg"><h2>THIS & THAT (2026)</h2><p>This & That</p></div>
+  </div>
+</div>
+
+<div id="p3" class="pagina">
+  <h1>Galería - Su historia :3</h1>
+  <div class="grid">
+    <div class="card gal"><img src="debut.jpg"><h2>2019 - Inicios</h2><p>Debut.</p></div>
+    <div class="card gal"><img src="godsmenu.jpeg"><h2>2020 - God's Menu</h2></div>
+    <div class="card gal"><img src="maniactour.jpg"><h2>2022 - MANIAC Tour</h2><p>Primera gira mundial grande.</p></div>
+    <div class="card gal"><img src="5starera.jpeg"><h2>2023 - Era 5-STAR</h2></div>
+    <div class="card gal"><img src="dominate.jpeg"><h2>2024-2025 - DominATE TOUR</h2><p>Su primera vez en Mexico.</p></div>
+    <div class="card gal"><img src="tat.jpeg"><h2>2026</h2><p>Era THIS & THAT, #1 en Billboard 200.</p></div>
+  </div>
+</div>
+
+<div id="p4" class="pagina">
+  <h1>COMEBACK: THIS & THAT</h1>
+  <p><b>10° mini álbum - 7 ago 2026 - JYP</b></p>
+  <img src="thisandthat.jpeg" style="width:100%;max-width:400px;border-radius:15px;display:block;margin:auto">
+  <p>Nuevo Comeback. Significa "esto y aquello" porque pueden hacer de todo. Creado por: <b>3RACHA</b>. Duración: 25 min.</p>
+  <p><b>Logro:</b> #1 en Billboard 200, su noveno #1 seguido. La principal llegó al #38 del Hot 100.</p>
+  <h2>VIDEO MUSICAL OFICIAL</h2>
+  <video controls src="V.mp4"></video>
+  <h2>Tracklist - 8 canciones</h2>
+  <p><b>1. RUN IT</b> - Pre-lanzamiento 24 junio.<br>
+  <b>2. This & That</b> - La principal.<br>
+  <b>3. After You</b> <br>
+  <b>4. FARMING</b><br>
+  <b>5. I Do</b> <br>
+  <b>6. Way Out</b> <br>
+  <b>7. Back Then</b> <br>
+  <b>8. This & That (Festival Ver.)</b> <br>
+  <p><b>Versiones:</b> THIS / THAT / TRUCK / 8 de cada miembro / FANS / LP</p>
+</div>
+
+<div id="p5" class="pagina">
+  <h1>Últimas Noticias</h1>
+  <div class="noticia"><h2> THIS & THAT en Billboard 200</h2><p>A 9 semanas volvió al #29. 7 semanas en #1 de World Albums. Nov 2026</p></div>
+  <div class="noticia"><h2> RUN IT World Tour 2026-2027</h2><p>Seúl, Japón, Hong Kong, Taiwán, Tailandia, Singapur. Primer grupo internacional en el Tokyo National Stadium.</p></div>
+  <div class="noticia"><h2> Seungmin - "FOR.EVER"</h2><p>Solo del 1 dic 2026, parte de SKZ-PLAYER. #1 en tendencias de YouTube.</p></div>
+  <div class="noticia"><h2> Single japonés "SUIATSU"</h2><p>Siguiente lanzamiento después de THIS & THAT. Finales 2026</p></div>
+  <div class="noticia"><h2> RUN IT SEOUL SPECIAL</h2><p>1 y 2 ene 2027 en Gocheok Sky Dome.</p></div>
+</div>
+
+<div id="p6" class="pagina">
+  <h1>Quiz - ¿Qué tan STAY eres?</h1>
+  <p><b>1. ¿Cual es el nombre del Fandom?</b></p>
+  <button class="boton" onclick="respuesta(1,'a')">A) STAY</button>
+  <button class="boton" onclick="respuesta(1,'b')">B) ARMY</button>
+  <button class="boton" onclick="respuesta(1,'c')">C) ONCE</button>
+  <p><b>2. ¿Quiénes forman parte de 3RACHA?</b></p>
+  <button class="boton" onclick="respuesta(2,'a')">A) Lee Know, Felix, I.N</button>
+  <button class="boton" onclick="respuesta(2,'b')">B) Bang Chan, Changbin, Han</button>
+  <button class="boton" onclick="respuesta(2,'c')">C) Hyunjin, Seungmin, Felix</button>
+  <p><b>3. ¿Cancion principal de THIS & THAT?</b></p>
+  <button class="boton" onclick="respuesta(3,'a')">A) RUN IT</button>
+  <button class="boton" onclick="respuesta(3,'b')">B) God's Menu</button>
+  <button class="boton" onclick="respuesta(3,'c')">C) This & That</button>
+  <p><b>4. ¿Quien es el lider de StrayKids?</b></p>
+  <button class="boton" onclick="respuesta(4,'a')">A) Bang Chan</button>
+  <button class="boton" onclick="respuesta(4,'b')">B) Lee Know</button>
+  <button class="boton" onclick="respuesta(4,'c')">C) Felix</button>
+  <p><b>5. ¿Quien es conocido por su voz grave?</b></p>
+  <button class="boton" onclick="respuesta(5,'a')">A) Seungmin</button>
+  <button class="boton" onclick="respuesta(5,'b')">B) Felix</button>
+  <button class="boton" onclick="respuesta(5,'c')">C) I.N</button>
+  <br><br>
+  <button class="boton" onclick="verResultado()">Ver mi resultado</button>
+  <h2 id="resultadoQuiz"></h2>
+</div>
+
+<script>
+  function ver(id){
+    var p = document.getElementsByClassName("pagina");
+    for(var i=0; i<p.length; i++){ p[i].classList.remove("activa"); }
+    document.getElementById(id).classList.add("activa");
+  }
+  var puntos = 0;
+  var contestadas = {};
+  function respuesta(pregunta, opcion){
+    var correctas = {1:'a', 2:'b', 3:'c', 4:'a', 5:'b'};
+    if(contestadas[pregunta]){ alert("Ya contestaste esta"); return; }
+    contestadas[pregunta] = true;
+    if(opcion == correctas[pregunta]){ puntos++; alert("Correcto! Llevas " + puntos + " puntos"); }
+    else { alert("Esa no era, sigue intentando"); }
+  }
+  function verResultado(){
+    var m = "";
+    if(puntos == 5){ m = "ERES STAY 100%! 5/5"; }
+    else if(puntos >= 3){ m = "Buena! " + puntos + "/5"; }
+    else { m = "Baby STAY " + puntos + "/5"; }
+    document.getElementById("resultadoQuiz").innerHTML = m;
+  }
+</script>
+</body>
+</html>
